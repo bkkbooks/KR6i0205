@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0205_000.yaml, hash: 'sha256:0b024779f5cf15ed6b95445f50e1ce7be22a9259410ffadb4498bc76c95f4b68'}
-  - {seq: 1, filename: KR6i0205_001.yaml, hash: 'sha256:3f82e8615c793f8e26148d5045bb1e8b0cd85e1cf66dca1b5a748c54ab531607'}
+  - {seq: 1, filename: KR6i0205_001.yaml, hash: 'sha256:a0c93f3e2d8d552316c5560a58f777587f69496543d92b72efdfa518214dc774'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0205_001.markers.yaml, hash: 'sha256:34b7319ca4eb1af8cf9d29a79751954e3568d8a0f021b2d7d2e7975d7281b280'}
+  - {seq: 0, role: markers, filename: assets/KR6i0205_000.markers.yaml, hash: 'sha256:4f3b0afc8d1b45f30adea44ba66bb988da26e09fcb23f0fdba76d475a903ff23'}
+  - {seq: 1, role: markers, filename: assets/KR6i0205_001.markers.yaml, hash: 'sha256:10bc45dc933d77863103c5e04da697d662b6409feacfdf51e71fc622f453d5ca'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 差摩婆帝授記經
   type: juan
   level: 1
-hash: sha256:dbb3579540889ea8d4e7b3b1e0f2f864586ff0553d8f27320c8c089d6e3ef4e4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d1d30673ea6f9b0cd37f45381fd9e1aeeb168eabae31e35ca0acbb6fa22261a3
