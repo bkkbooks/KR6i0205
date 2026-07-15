@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0205/v1
 canonical_location: https://kanripo.org/bkk/KR6i0205/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 差摩婆帝授記經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0205_000.yaml, hash: 'sha256:0b024779f5cf15ed6b95445f50e1ce7be22a9259410ffadb4498bc76c95f4b68'}
-  - {seq: 1, filename: KR6i0205_001.yaml, hash: 'sha256:a0c93f3e2d8d552316c5560a58f777587f69496543d92b72efdfa518214dc774'}
+  - {seq: 1, filename: KR6i0205_001.yaml, hash: 'sha256:94f6715c7496a52a4d9943ab854d7b5183e45152c7d141e49675dc04e85ba639'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0205_000.markers.yaml, hash: 'sha256:4f3b0afc8d1b45f30adea44ba66bb988da26e09fcb23f0fdba76d475a903ff23'}
-  - {seq: 1, role: markers, filename: assets/KR6i0205_001.markers.yaml, hash: 'sha256:10bc45dc933d77863103c5e04da697d662b6409feacfdf51e71fc622f453d5ca'}
+  - {seq: 1, role: markers, filename: assets/KR6i0205_001.markers.yaml, hash: 'sha256:ebd0b756b3043eacb3631dc4dab0d8c98080c086cb5cc4d67349068519568ec5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 差摩婆帝授記經
   type: juan
   level: 1
-hash: sha256:d1d30673ea6f9b0cd37f45381fd9e1aeeb168eabae31e35ca0acbb6fa22261a3
+hash: sha256:c53300124917d67926d693ae289c8ffaaa13e6b4672756bb054b14c53b6dbd49
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
